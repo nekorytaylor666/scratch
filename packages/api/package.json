@@ -12,6 +12,7 @@
   "scripts": {},
   "dependencies": {
     "@ai-sdk/google": "^3.0.1",
+    "@google/generative-ai": "^0.24.1",
     "@scratch-marketing/auth": "workspace:*",
     "@scratch-marketing/db": "workspace:*",
     "@scratch-marketing/env": "workspace:*",
