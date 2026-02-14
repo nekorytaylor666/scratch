@@ -1,0 +1,24 @@
+{
+  "name": "@scratch-marketing/auth",
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./*": {
+      "default": "./src/*.ts"
+    }
+  },
+  "scripts": {},
+  "dependencies": {
+    "@scratch-marketing/db": "workspace:*",
+    "@scratch-marketing/env": "workspace:*",
+    "better-auth": "catalog:",
+    "dotenv": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@scratch-marketing/config": "workspace:*",
+    "typescript": "catalog:"
+  }
+}
