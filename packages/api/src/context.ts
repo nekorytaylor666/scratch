@@ -1,10 +1,9 @@
+import { auth } from "@scratch-marketing/auth";
 import type { Context as HonoContext } from "hono";
 
-import { auth } from "@scratch-marketing/auth";
-
-export type CreateContextOptions = {
+export interface CreateContextOptions {
   context: HonoContext;
-};
+}
 
 export async function createContext({ context }: CreateContextOptions) {
   const session = await auth.api.getSession({

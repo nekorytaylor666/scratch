@@ -11,16 +11,21 @@
   },
   "scripts": {},
   "dependencies": {
+    "@ai-sdk/google": "^3.0.1",
+    "@google/generative-ai": "^0.24.1",
     "@scratch-marketing/auth": "workspace:*",
     "@scratch-marketing/db": "workspace:*",
     "@scratch-marketing/env": "workspace:*",
     "@trpc/client": "catalog:",
     "@trpc/server": "catalog:",
+    "ai": "catalog:",
     "dotenv": "catalog:",
+    "drizzle-orm": "^0.45.1",
     "zod": "catalog:"
   },
   "devDependencies": {
     "@scratch-marketing/config": "workspace:*",
+    "@types/bun": "catalog:",
     "hono": "catalog:",
     "typescript": "catalog:"
   }
